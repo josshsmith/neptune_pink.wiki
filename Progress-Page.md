@@ -7,3 +7,10 @@
 - Sensors and devices that are to be used have been identified as RTL-SDR, Raspberry Pi, nrf52840, M5, and PC for mobile app
 - KPIs have started to be formed
 - Research has begun
+
+## 27/04/24
+- https://www.amsa.gov.au/page-categories/automatic-identification-system
+  - AIS holds two frequencies, 161.975 MHz and 162.025 MHz
+  - AIS Transmitter power is less than 100W
+- Transmitter range mostly depends on position of antenna, which for small boats is typically a maximum of 9km range at sea level for a 25W radio https://www.radioddity.com/blogs/all/how-far-will-a-radio-transmit
+- Expected AIS information is at best going to be 15 nautical miles https://help.marinetraffic.com/hc/en-us/articles/203990918--What-is-the-typical-range-of-the-AIS 

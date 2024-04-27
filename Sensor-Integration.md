@@ -39,7 +39,7 @@ The data can be split into two types: **Dynamic Data** and **Static Data**. Note
 
 All information taken from: https://help.marinetraffic.com/hc/en-us/articles/205426887-What-kind-of-information-is-AIS-transmitted
 
-The position reports and all other dynamic data are broadcasted frequently, estimated between 2-10 seconds based on the vehicle's velocity. However, the static data, like the name and dimensions, will only be broadcasted every 6 minutes.
+The position reports and all other dynamic data are broadcasted frequently, estimated between 2-10 seconds based on the vehicle's velocity for Class A vehicles and every 30 seconds for Class B vehicles. However, the static data, like the name and dimensions, will only be broadcasted every 6 minutes.
 
 All information found is as according to [AMSA](https://www.amsa.gov.au/page-categories/automatic-identification-system) and [MarineTraffic.com](https://help.marinetraffic.com/hc/en-us/articles/205426887-What-kind-of-information-is-AIS-transmitted).
 

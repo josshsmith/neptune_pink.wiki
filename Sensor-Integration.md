@@ -15,12 +15,10 @@ TO BE ADVISED: The level of abstraction the RTL-SDR has access to is largely unk
 ## AIS Data Protocol
 The exact AIS data protocol will need to be investigated further once the team has access to the RTL-SDR. However, the information and frequency that is sent from each transponder is known. 
 
-The data can be split into two types: **Dynamic Data** and **Static Data**
+The data can be split into two types: **Dynamic Data** and **Static Data**. Note that below only shows the data transmitted by Class B units, which is what the CityCat is labelled as.
 
 **Dynamic Data**
 - The Maritime Mobile Service Identity Number (MMSI) - Unique Identification Number
-- AIS Navigation Status - A manual flag set by the crew to indicate what is currently occurring on the vessel. See [here](https://help.marinetraffic.com/hc/en-us/articles/203990998-What-is-the-significance-of-the-AIS-Navigational-Status-Values)
-- Rate of Turn - Indicating whether it is to the right or left, up to 720 degrees per minute
 - Speed over Ground - The speed of the vessel up to 102 knots, with a 0.1-knot resolution
 - Position Coordinates - A set of latitude and longitude coordinates with up to 0.0001 minutes of accuracy
 - Course over Ground - The angle at which the vessel's course over ground is currently facing, with accuracy of up to 0.1 degrees 
@@ -30,16 +28,13 @@ The data can be split into two types: **Dynamic Data** and **Static Data**
 
 
 **Static Data**
-- International Maritime Organisation Number (IMO)
 - Call Sign - The international radio call sign assigned by the country of origin
 - Name - The name of the vessel, up to a maximum of 20 characters
 - Type - The AIS ID of the vessel. See [here
 ](https://help.marinetraffic.com/hc/en-us/articles/205579997-What-is-the-significance-of-the-AIS-Shiptype-number)- Dimensions - 
 - Location of the positioning system's antenna on board the vessel 
 - Type of positioning system
-- Draught - The depth of the vessel below the waterline
-- Destination - The name of the destination, up to a maximum of 20 characters
-- Estimated Time of Arrival (ETA) - The ETA in UTC month/date hours:minutes
+
 
 All information taken from: https://help.marinetraffic.com/hc/en-us/articles/205426887-What-kind-of-information-is-AIS-transmitted
 

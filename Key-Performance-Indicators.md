@@ -5,8 +5,7 @@ Note: These objectives need to be made into quantifiable / measurable results to
 In order to measure the success of the Neptune Pink project the following key performance indicators (KPIs) have been developed. Key performance indicators will help the team to reach success in the project.
 1. Able to receive AIS signal from nearby marine vehicles
     - Be able to receive all data with RSSI values of at least -70 or more from AIS-2 (162.025 MHz) on the **RADIO RECEIVER**
-    - Read data from the AIS-2 Band at a rate of at least once every 25ms.
-        - Receive time has been derived from the frequency being divided into 2250 time slots that repeat every 60 seconds as per [ASMA](https://www.amsa.gov.au/page-categories/automatic-identification-system), ensuring that every data packet being sent is read at least once
+    - Read data from the AIS-2 Band at a rate of at least once every 200ms, ensuring that a minimum of 10 moving ships data can be processed as the position reports can be broadcasted as frequently as every 2 seconds according to [ASMA](https://www.amsa.gov.au/page-categories/automatic-identification-system)
 2. Able to process all relevant data from the **RADIO RECEIVER** without overflow i.e. Can handle a message rate of every 25ms
     - Access the radio data from the **RADIO RECEIVER** 
     - Parse all of the received data, accepting only valid data

@@ -14,3 +14,6 @@
   - AIS Transmitter power is less than 100W
 - Transmitter range mostly depends on position of antenna, which for small boats is typically a maximum of 9km range at sea level for a 25W radio https://www.radioddity.com/blogs/all/how-far-will-a-radio-transmit
 - Expected AIS information is at best going to be 15 nautical miles https://help.marinetraffic.com/hc/en-us/articles/203990918--What-is-the-typical-range-of-the-AIS 
+- Updated draft of objectives to use to develop KPIs
+- Add Sensor Integration information
+- Add Message Protocol Diagram for Wired and Wireless Communication

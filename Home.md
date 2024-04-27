@@ -57,3 +57,6 @@ Team Members:
 - Algorithm Schemes Used
 - DIKW Pyramid Abstraction
 - Daily project updates
+
+![image](https://github.com/josshsmith/neptune_pink/assets/110216837/1e95d42e-16f7-443f-8a09-3684719328bd)
+

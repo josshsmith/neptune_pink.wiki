@@ -31,7 +31,8 @@ The data can be split into two types: **Dynamic Data** and **Static Data**. Note
 - Call Sign - The international radio call sign assigned by the country of origin
 - Name - The name of the vessel, up to a maximum of 20 characters
 - Type - The AIS ID of the vessel. See [here
-](https://help.marinetraffic.com/hc/en-us/articles/205579997-What-is-the-significance-of-the-AIS-Shiptype-number)- Dimensions - 
+](https://help.marinetraffic.com/hc/en-us/articles/205579997-What-is-the-significance-of-the-AIS-Shiptype-number)
+- Dimensions - The dimensions of the ship
 - Location of the positioning system's antenna on board the vessel 
 - Type of positioning system
 

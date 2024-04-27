@@ -12,8 +12,8 @@ In order to measure the success of the Neptune Pink project the following key pe
         - Additional Data that could be packaged: https://help.marinetraffic.com/hc/en-us/articles/205426887-What-kind-of-information-is-AIS-transmitted
     - Publish data via MQTT / Cloud Database
     - Send data via UART to the nrf52840dk
-3. dwa
-4. dwa
+3. nrf52840DK
+4. Core M5
 5. dwa
 
 

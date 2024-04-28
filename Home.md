@@ -10,3 +10,5 @@ Team Members:
 2. Cameron Miller
 3. Connor Davis
 4. Joshua Smith
+
+Code Progress is in the code section of the Github repo.

@@ -20,5 +20,7 @@ As discussed, we will have 6 major interfaces. Below shows what the process woul
 
 # Bluetooth Message Protocol Diagram
 The following graphic lays out the intended Bluetooth Packet structure to be sent from the nrf52840 DK to the mobile M5-Core2 Node for the purpose of maintaining a displayable list of currently identified vessels. This packet structure includes all required data fields. 
+
+This will allow the M5-Core2 to update it's displayable list of vessels. The nrf52840 DK will signal removal of a vessel after 3 minutes of no received data by filling all fields trailing the MSSI with 0 bytes. 
 ![Bluetooth Protocol](https://github.com/josshsmith/neptune_pink/assets/141880788/bd6343d1-1138-4514-97ea-916304827984)
 

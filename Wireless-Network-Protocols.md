@@ -2,4 +2,5 @@ Wireless Network Communication or IoT protocols/Web dashboards - e.g. What is th
 
 ## Message Protocol Diagrams
 As discussed above, we will have 6 major interfaces. Below shows what the process would be for transferring a received signal from the radio all the way to the display. This should only be required to occur 5 times every 30 seconds to meet the KPIs outlined.
-![image](https://github.com/josshsmith/neptune_pink/assets/110216837/1377572d-7b9b-4ef9-b46c-442d20a316b1)
+![image](https://github.com/josshsmith/neptune_pink/assets/110216837/946e8d43-ced4-47c5-9273-961724f868a1)
+

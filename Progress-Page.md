@@ -17,3 +17,8 @@
 - Updated draft of objectives to use to develop KPIs
 - Add Sensor Integration information
 - Add Message Protocol Diagram for Wired and Wireless Communication
+
+## 28/04/24
+- Finalised KPIs
+- Updated Message Protocol Diagram
+- Add Project Description and Algorithm Options

@@ -1,6 +1,7 @@
 # Scenario: Maritime Traffic Monitoring and Vessel Tracking
 In this scenario, the system would be used by a maritime authority or a shipping company to monitor and track vessel movements in a specific region or along a particular shipping route.
-![image](https://github.com/josshsmith/neptune_pink/assets/141536363/2310c2cb-48a2-4df6-b88a-290ed191b92e)
+![Pyramid Diagram Template (1)](https://github.com/josshsmith/neptune_pink/assets/141536363/f442ab97-803c-4350-8ff6-9bd6f5d87a41)
+
 
 
 # Summary

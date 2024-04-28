@@ -11,7 +11,7 @@ The RTL-SDR radio receive is a Software Defined Radio (SDR) that allows for the 
 TO BE ADVISED: The level of abstraction the RTL-SDR has access to is largely unknown. However, it appears not viable to undertaking the demodulating and reading process from scratch. Using and referencing either the [AIS-Catcher](https://github.com/jvde-github/AIS-catcher) may be the best option, depending on what existing software we are allowed to use.
 
 ## AIS Data Protocol
-The exact AIS data protocol will need to be investigated further once the team has access to the RTL-SDR. However, the information and frequency that is sent from each transponder is known. 
+The exact AIS data protocol will need to be investigated further once the team has access to the RTL-SDR. However, according to the AIS-Catcher it appears as though all data is transferred via NMEA strings. Additionally, the information and frequency that is sent from each transponder is known. 
 
 The data can be split into two types: **Dynamic Data** and **Static Data**. Note that below only shows the data transmitted by Class B units, which is what the CityCat is labelled as.
 
@@ -21,9 +21,8 @@ The data can be split into two types: **Dynamic Data** and **Static Data**. Note
 - Position Coordinates - A set of latitude and longitude coordinates with up to 0.0001 minutes of accuracy
 - Course over Ground - The angle at which the vessel's course over ground is currently facing, with accuracy of up to 0.1 degrees 
 - Heading - The angle as a whole number of the vessel's current heading, i.e. the angle between north and the direction of the destination
-- Bearing - The angle as a whole number of the vessel's current bearing, i.e. the angle between north and the direction the vessel is currently heading
+- Bearing - The angle as a whole number of the vessel's current bearing, i.e. the angle between north and the direction the vessel is currently moving in
 - UTC Seconds - The UTC time when the data packet was generated
-
 
 **Static Data**
 - Call Sign - The international radio call sign assigned by the country of origin
@@ -33,7 +32,6 @@ The data can be split into two types: **Dynamic Data** and **Static Data**. Note
 - Dimensions - The dimensions of the ship
 - Location of the positioning system's antenna on board the vessel 
 - Type of positioning system
-
 
 All information taken from: https://help.marinetraffic.com/hc/en-us/articles/205426887-What-kind-of-information-is-AIS-transmitted
 

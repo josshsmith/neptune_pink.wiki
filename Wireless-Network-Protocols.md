@@ -19,6 +19,6 @@ As discussed, we will have 6 major interfaces. Below shows what the process woul
 ![image](https://github.com/josshsmith/neptune_pink/assets/110216837/458b8133-ef28-44a5-8326-623746803aa3)
 
 # Bluetooth Message Protocol Diagram
-The following graphic lays out the intended Bluetooth Packet structure to be sent from the nrf52840 DK to the mobile M5-Core2 Node for the purpose of maintaining a displayable list of currently identified ships. This packet structure includes all required data fields. 
+The following graphic lays out the intended Bluetooth Packet structure to be sent from the nrf52840 DK to the mobile M5-Core2 Node for the purpose of maintaining a displayable list of currently identified vessels. This packet structure includes all required data fields. 
 ![Bluetooth Protocol](https://github.com/josshsmith/neptune_pink/assets/141880788/bd6343d1-1138-4514-97ea-916304827984)
 

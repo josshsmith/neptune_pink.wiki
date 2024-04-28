@@ -4,7 +4,7 @@ The overall network topology is a Mobile 'Sensor' Node, containing the Raspberry
 - The base node will view the data from the online database, read it and process the data such that only valuable information is displayed. It will use a custom Bluetooth advertising protocol to communicate this information to the display node.
 - The display node will display the received data over Bluetooth communication.
 
-For all physical communication systems, a USB connection is made with a serial UART communication method between these devices. This occurs between the radar receiver and the Raspberry Pi. The Raspberry Pi is excepted to read NMEA strings from the RTL-SDR, and the communication between the PC and the nrf52840 DK is expected to be through JSON files. It is expected for all cases to have a data throughput of at minimum 5 signals every 30 seconds.
+For all physical communication systems, a USB connection is made with a serial UART communication method between these devices. This occurs between the radar receiver and the Raspberry Pi. The Raspberry Pi is expected to read NMEA strings from the RTL-SDR, and the communication between the PC and the nrf52840 DK is expected to be through JSON files. It is expected for all cases to have a data throughput of at minimum 5 signals every 30 seconds.
 - The RTL-SDR will communicate all information received to the Raspberry Pi.
 - The PC will communicate only the information that is to be displayed, that being the Name, MSSI, Position, and Velocity of the nearest 5 vessels through JSON to the nrf52840 DK.
 

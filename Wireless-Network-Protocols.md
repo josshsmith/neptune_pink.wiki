@@ -1,6 +1,6 @@
 # Wireless Network Architecture
 The overall network topology is a Mobile 'Sensor' Node, containing the Raspberry Pi and RTL-SDR, a Static 'Base' Node, which contains the PC and nrf52840 DK, and a Mobile 'Display' Node, which is the M5 Core 2. 
-- The sensor node will gather information and upload it to an online database
+- The sensor node will gather information and upload it to an online database.
 - The base node will view the data from the online database, read it and process the data such that only valuable information is displayed. It will use a custom Bluetooth advertising protocol to communicate this information to the display node.
 - The display node will display the received data over Bluetooth communication.
 

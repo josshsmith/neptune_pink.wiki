@@ -1,3 +1,6 @@
 # Project  Description
+The project that Neptune Pink has selected is Cobolt 4 - Marine Vehicle AIS Transponder tracking using a Software Defined Radio (SDR). Through the use of an RTL-SDR radio receiver and an embedded linux board like the Raspberry Pi board, the team will be able to track radio signals sent out automatically by marine vessels. Through dedicated AIS channels and protocols, the position, velocity, and other information of nearby marine vessels will be able to be tracked.
 
-Project and Scenario Description (e.g. what is the project)
+Once this information has been received by the RTL-SDR and processed by the Raspberry Pi, it will be uploaded to a server database through a wifi / hotspot connection. Once the data has been uploaded to the server database, a PC in a different location will be able to access the server data. This data will be processed such that the closest 5 marine vessels will only be considered. If required, any advanced algorithms will also be applied on the PC.
+
+This marine vessel information will then be serialised into a JSON and sent via UART to the nrf52840 DK. The nrf52840 DK will proceed to use a custom Bluetooth Broadcasting protocol to send the data through Bluetooth to a mobile display - the M5 Core2. The M5 Core2 will use text to display the information of the surrounding 5 marine vessels from the radar. Ultimately, we will be able to track these marine vessels and display them remotely.

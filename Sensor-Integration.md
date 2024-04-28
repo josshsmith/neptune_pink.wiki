@@ -1,5 +1,3 @@
-What sensors are used? What type of data is required? How are the sensors integrated?
-
 # Sensor Integration - Overview
 Sensor Integration is a vital part of all projects as it is produces the underlying data that all IoT systems require. Without appropriate, reliable sensor integration an IoT system will suffer severely. 
 

@@ -1,5 +1,3 @@
-Note: These objectives need to be made into quantifiable / measurable results to be an appropriate KPI.
-
 # Defining Success
 In order to measure the success of the Neptune Pink project the following key performance indicators (KPIs) have been developed. Key performance indicators will help the team to reach success in the project.
 1. The RTL-SDR is able to receive and communicate a minimum of 5 AIS signals every 30 seconds in a high traffic marine environment.

@@ -44,3 +44,4 @@
 
 ## Important References
 - [BLE Arduino Reference](https://www.arduino.cc/reference/en/libraries/arduinoble/)
+- [Zephyr Unpacking JSON](https://blog.golioth.io/how-to-parse-json-data-in-zephyr/)

@@ -24,5 +24,5 @@
 - Add Project Description and Algorithm Options
 
 ## 02/05/24
-- Using newly developed knowledge of PHP and mysql. The marine vessel database and web server has been implemented locally (localhost). 
+- Using newly developed knowledge of PHP and mysql, The marine vessel database and web server has been implemented locally (localhost). 
 - Next steps are to move onto web hosting service.

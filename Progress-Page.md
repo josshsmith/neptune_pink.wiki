@@ -26,3 +26,10 @@
 ## 02/05/24
 - Using newly developed knowledge of PHP and mysql, The marine vessel database and web server has been implemented locally (localhost). 
 - Next steps are to move onto web hosting service.
+
+## 15/05/24
+- Developed process for receiving data from the server to PC
+- Updated JSON sending library to send and encode data from the PC to the nrf52840
+- Convert string representation of JSON to usable data
+- Developed bluetooth communication method between the nrf52840dk and the M5
+

@@ -32,7 +32,7 @@
 (CORS) which will not allow post requests to be made from embedded devices.
 - Workaround: Use a paid, more feature complete service that supports CORS.
 
-## 06/05/24
+## 08/05/24
 
 - Setup server using hostinger to host website. First tests at making get and post requests from a python client are successful.
 

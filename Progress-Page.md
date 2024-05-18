@@ -27,6 +27,15 @@
 - Using newly developed knowledge of PHP and mysql, The marine vessel database and web server has been implemented locally (localhost). 
 - Next steps are to move onto web hosting service.
 
+## 05/05/24
+- Tried several free web hosting services with no success. Current issue is that free websites do not support Cross Origin Resource Sharing
+(CORS) which will not allow post requests to be made from embedded devices.
+- Workaround: Use a paid, more feature complete service that supports CORS.
+
+## 06/05/24
+
+- Setup server using hostinger to host website. First tests at making get and post requests from a python client are successful.
+
 ## 15/05/24
 - Developed process for receiving data from the server to PC
 - Updated JSON sending library to send and encode data from the PC to the nrf52840

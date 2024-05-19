@@ -23,7 +23,7 @@
 - Updated Message Protocol Diagram
 - Add Project Description and Algorithm Options
 
-# 30/04/24
+## 30/04/24
 - Received the Raspberry Pi and Radar from Matt
 - Shown that it can be used with a battery pack and can connect to a hotspot such that the radar is mobile
 - Starting progress on the communication between nrf52840dk and advertising set
@@ -56,11 +56,11 @@
 - Convert string representation of JSON to usable data
 - Developed bluetooth communication method between the nrf52840dk and the M5
 
-# 17/05/24
+## 17/05/24
 - After testing both extended and normal Bluetooth advertising over the last few days, finalised an appropriate protocol to send data via advertising
 - Received successfully on the M5Core2 (mobile node)
 
-# 18/05/24
+## 18/05/24
 - Display of mobile node is finalized and robust, using buttons to access the 4 most recent vessel updates
 - Finalised the uploading of the radio data to the server
 - Further testing of the radio receiver in practice

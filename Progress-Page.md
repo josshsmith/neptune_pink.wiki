@@ -19,12 +19,18 @@
 - Add Message Protocol Diagram for Wired and Wireless Communication
 
 ## 28/04/24
-- Finalised KPIs
+- Finalised KPIs for Milestone
 - Updated Message Protocol Diagram
 - Add Project Description and Algorithm Options
 
+# 30/04/24
+- Received the Raspberry Pi and Radar from Matt
+- Shown that it can be used with a battery pack and can connect to a hotspot such that the radar is mobile
+- Starting progress on the communication between nrf52840dk and advertising set
+- Investigation into packing and transmitting JSON files between PC and nrf52840dk
+
 ## 02/05/24
-- Using newly developed knowledge of PHP and mysql, The marine vessel database and web server has been implemented locally (localhost). 
+- Using newly developed knowledge of PHP and mysql, the marine vessel database and web server has been implemented locally (localhost). 
 - Next steps are to move onto web hosting service.
 
 ## 05/05/24
@@ -32,9 +38,17 @@
 (CORS) which will not allow post requests to be made from embedded devices.
 - Workaround: Use a paid, more feature complete service that supports CORS.
 
-## 08/05/24
+## 07/05/24
+- Implementation of the AIS-catcher on the radio receiver
+- Trial and implemented AIS-catcher, receiving a packet from the radio
 
+## 08/05/24
 - Setup server using hostinger to host website. First tests at making get and post requests from a python client are successful.
+
+## 12/05/24
+- Finalized the continual updates from the server to the PC of the latest received messages
+- Implemented the packaging of the JSONs appropriately and transfer to the nrf52840dk, receiving via uart
+- Further developed the radio receiver to be able to access the data from AIS catcher and upload the data to the server
 
 ## 15/05/24
 - Developed process for receiving data from the server to PC
@@ -42,3 +56,11 @@
 - Convert string representation of JSON to usable data
 - Developed bluetooth communication method between the nrf52840dk and the M5
 
+# 17/05/24
+- After testing both extended and normal Bluetooth advertising over the last few days, finalised an appropriate protocol to send data via advertising
+- Received successfully on the M5Core2 (mobile node)
+
+# 18/05/24
+- Display of mobile node is finalized and robust, using buttons to access the 4 most recent vessel updates
+- Finalised the uploading of the radio data to the server
+- Further testing of the radio receiver in practice

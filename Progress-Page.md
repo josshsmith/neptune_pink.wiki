@@ -64,3 +64,7 @@
 - Display of mobile node is finalized and robust, using buttons to access the 4 most recent vessel updates
 - Finalised the uploading of the radio data to the server
 - Further testing of the radio receiver in practice
+
+## 19/05/24
+- Established significant unreliability of provided hardware to capture signals. Antenna provided estimated to be ~4x too short for required frequencies. 
+- Significant testing with longer antenna unable to provide reliable results, with fragmented messages detected on occasion. Further investigation into provided SDR chip required. Mock data generated in order to demonstrate all other functionality. 
